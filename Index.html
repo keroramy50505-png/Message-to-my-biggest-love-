@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Secret ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #100d18, #491c3d);
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+}
+
+.box {
+  width: 100%;
+  max-width: 420px;
+  padding: 35px 22px;
+  border-radius: 25px;
+  background: #ffffff12;
+  border: 1px solid #ffffff30;
+  box-shadow: 0 10px 40px #0006;
+}
+
+h1 {
+  color: #ff91bd;
+}
+
+input {
+  width: 90%;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #ff91bd;
+  background: #211728;
+  color: white;
+  text-align: center;
+  font-size: 17px;
+  margin-top: 15px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 12px;
+  background: #e94e94;
+  color: white;
+  font-size: 16px;
+}
+
+#message {
+  display: none;
+}
+
+.heart {
+  font-size: 45px;
+  animation: beat 1s infinite;
+}
+
+p {
+  font-size: 19px;
+  line-height: 2.1;
+}
+
+@keyframes beat {
+  50% {
+    transform: scale(1.2);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<div id="login">
+  <div class="heart">❤️</div>
+
+  <h1>A Little Secret</h1>
+
+  <p>في رسالة مخصوصة ليكي...</p>
+
+  <input
+    id="pass"
+    type="password"
+    placeholder="Enter Password"
+  >
+
+  <br>
+
+  <button onclick="checkPassword()">
+    افتحي المفاجأة ❤️
+  </button>
+
+  <p id="error"></p>
+</div>
+
+<div id="message">
+
+  <div class="heart">❤️</div>
+
+  <h1>إلى توتي ❤️</h1>
+
+  <p>
+    توتي أحلى حاجة حصلتلي فحياتي 😍
+
+    <br><br>
+
+    يمكن مقصر شوية معاكي بس عايزك تفتكري
+    إني بحبك دايماً ومش هبطل أحبك طول حياتي
+
+    <br><br>
+
+    وهبقى سندك وضهرك وكل حاجة ليكي فالدنيا
+
+    <br><br>
+
+    ومش هسيبك أبداً أبداً أبداً
+
+    <br><br>
+
+    بحبك يا توتييييي 😍😍❤️
+  </p>
+
+  <div class="heart">💗</div>
+
+</div>
+
+</div>
+
+<script>
+function checkPassword() {
+
+  let p = document.getElementById("pass").value;
+
+  if (p === "بحبها") {
+
+    document.getElementById("login").style.display = "none";
+
+    document.getElementById("message").style.display = "block";
+
+  } else {
+
+    document.getElementById("error").innerText =
+    "الباسورد غلط، حاولي تاني ❤️";
+
+  }
+}
+</script>
+
+</body>
+</html>
